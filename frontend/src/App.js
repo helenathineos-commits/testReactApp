@@ -1,7 +1,9 @@
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Header from './components/Header';
 
 const App = () => {
   return (
-      <h1>images gallery</h1>
+      <Header title="Images Gallery"/>
   );
 }
 
